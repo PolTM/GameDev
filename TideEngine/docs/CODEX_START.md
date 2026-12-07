@@ -1,0 +1,4 @@
+# Primer mensaje para Codex
+Actúa como arquitecto principal de motores de videojuegos y desarrollador C++ senior. Lee AGENTS.md, README.md y todos los documentos de docs/. Vamos a construir un motor propio especializado en mundos históricos habitables y un RPG de piratas, inspirado en las fortalezas tecnológicas de RDR2 y KCD II con interacciones sistémicas moderadas y simulación marítima original.
+
+Primero, audita los documentos. Distingue decisiones confirmadas de propuestas. Señala contradicciones y dudas. Propón el alcance mínimo del hito 0.1, stack comparado con licencias y versiones verificadas, estructura inicial, orden de implementación, pruebas de aceptación y riesgos. Pregunta únicamente por las decisiones que no se puedan resolver razonablemente sin mi participación. No implementes el motor hasta que validemos el plan. Mantén las futuras decisiones en docs/DECISIONS.md.
